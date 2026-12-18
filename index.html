@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1b; --muted: #6b6a66; --bg: #faf9f6; --line: #e3e1dc; --accent: #2a78d6; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ebe9e4; --muted: #a09e98; --bg: #1a1a19; --line: #333230; --accent: #6ea8ec; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 3rem 1rem 4rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+  .sub { color: var(--muted); margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Expense Tracker</h1>
+  <p class="sub">A personal, self-hosted expense tracker for one HDFC Bank account.</p>
+
+  <p>Expense Tracker reads the transaction alert emails that HDFC Bank sends to a Gmail inbox, turns each one into a
+  transaction, and shows monthly spending by category on a local dashboard. It runs on the owner's own computer; there is
+  no hosted service and no account to sign up for.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads only emails from HDFC Bank's alert addresses, using read-only Gmail access.</li>
+    <li>Extracts the amount, date, payee and payment method from each alert.</li>
+    <li>Stores transactions in a local database and categorises them with rules the owner sets.</li>
+    <li>Shows monthly totals, trends and a spend-pace comparison against the previous month.</li>
+  </ul>
+
+  <h2>Who it is for</h2>
+  <p>This is a single-user application built and used by its author. It is not distributed, and the Google sign-in it
+  uses is for the author's own Gmail account.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>

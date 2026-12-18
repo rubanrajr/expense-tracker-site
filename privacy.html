@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker - Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1b; --muted: #6b6a66; --bg: #faf9f6; --line: #e3e1dc; --accent: #2a78d6; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #ebe9e4; --muted: #a09e98; --bg: #1a1a19; --line: #333230; --accent: #6ea8ec; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 3rem 1rem 4rem; }
+  h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+  .sub { color: var(--muted); margin: 0 0 2rem; }
+  h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="sub">Expense Tracker. Last updated 18 December 2026.</p>
+
+  <p>Expense Tracker is a personal application that runs on its owner's own computer. This page describes what data it
+  accesses through Google services and what happens to that data.</p>
+
+  <h2>Google data the app accesses</h2>
+  <p>The app requests read-only access to Gmail (the <code>gmail.readonly</code> scope). It uses that access only to
+  search for and read transaction alert emails sent by HDFC Bank. Mail from any other sender is not read.</p>
+
+  <h2>How the data is used</h2>
+  <ul>
+    <li>Each alert email is parsed into a transaction: amount, date, payee, payment method and bank reference.</li>
+    <li>Transactions are stored in a database file on the owner's computer and shown on a local dashboard.</li>
+    <li>The text of an email is kept only when it could not be parsed, so the parser can be fixed and re-run.</li>
+    <li>The Google sign-in token is stored in the same local database and is used solely to read mail as described above.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>No data is sent to any third party. There is no server other than the one running on the owner's own machine, no
+  analytics, and no advertising. Data is never sold or transferred.</p>
+
+  <h2>Limited use</h2>
+  <p>Expense Tracker's use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes">Google
+  API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Retention and deletion</h2>
+  <p>Data stays on the owner's computer until the owner deletes it. Disconnecting Gmail in the app's Settings page removes
+  the stored token. Access can also be revoked at any time from the
+  <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>, after which the app can no
+  longer read mail.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to the support email shown on the Google sign-in consent screen.</p>
+
+  <footer>
+    <a href="index.html">Home</a>
+  </footer>
+</main>
+</body>
+</html>
